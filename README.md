@@ -17,7 +17,7 @@ Portal desenvolvido para centralizar e organizar minhas certificações técnica
 
 Este projeto foi criado com o objetivo de apresentar minha evolução técnica de forma organizada, profissional e acessível para recrutadores e empresas da área de tecnologia.
 
-Os certificados foram separados por categorias estratégicas com foco em Desenvolvimento Back-End e tecnologias modernas.
+Os certificados foram separados por categorias estratégicas com foco em Desenvolvimento Fullstack Java e tecnologias modernas.
 
 ---
 
@@ -109,11 +109,12 @@ Projeto hospedado utilizando GitHub Pages.
 
 ## Kauê Dota
 
-Desenvolvedor Back-End focado em:
-- Python
-- FastAPI
+Fullstack Java Developer focado em:
 - Java
 - Spring Boot
+- React
+- Python
+- FastAPI
 - APIs REST
 - Inteligência Artificial
 
