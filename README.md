@@ -58,6 +58,15 @@ Os certificados foram separados por categorias estratégicas com foco em Desenvo
 - SQL
 - NoSQL
 - Banco de Dados Relacionais
+- Fundamentos de Banco de Dados e SQL
+- Consultas SQL com Microsoft Copilot
+
+## 📊 Excel, Dados e Copilot
+- Excel 365
+- Dashboards
+- Análise de Bases de Dados com Excel e Copilot
+- ETL com Excel e Power Query
+- Microsoft Copilot
 
 ## 🧪 QA
 - Qualidade de Software
