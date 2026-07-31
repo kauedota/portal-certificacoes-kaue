@@ -37,6 +37,7 @@ Os certificados foram separados por categorias estratégicas com foco em Desenvo
 ## 🐍 Python e Backend
 - Python
 - ETL com Python
+- IA Generativa em Pipeline de ETL
 - Estruturas de Dados
 - Manipulação de Dados
 - Funções Python
